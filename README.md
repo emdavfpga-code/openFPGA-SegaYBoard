@@ -62,4 +62,8 @@ EmDav developed the Pocket integration, controls, menus and score storage. Thank
 
 Released bitstream SHA-256 `f5e9702436580e56c3c3393fe483f91ac7c1499f7b9a2f041d8bdb817c81892e`
 
+## Support
 
+This core is free and always will be. If you'd like to support my Pocket porting work, you can [buy me a coffee](https://buymeacoffee.com/emdavfpgav).
+
+<a href="https://buymeacoffee.com/emdavfpgav"><img src="https://raw.githubusercontent.com/emdavfpga-code/openFPGA-Battletoads/1a2ee0d9f5565688d263b91995d32ef1c2679331/docs/images/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee QR code" width="180"></a>
